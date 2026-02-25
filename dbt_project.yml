@@ -55,17 +55,4 @@ models:
       +schema: marts
       +tags: ['marts']
      
-      # Core financial metrics
-      core:
-        +materialized: table
-        +tags: ['marts', 'core']
-       
-      # Portfolio analytics
-      portfolio:
-        +materialized: table
-        +tags: ['marts', 'portfolio']
-       
-      # Risk and compliance
-      risk:
-        +materialized: table
-        +tags: ['marts', 'risk']
+      
